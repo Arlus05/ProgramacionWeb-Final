@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Registro - DamWoon Perú</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/estilos.css"/>
+  <link rel="stylesheet" href="css/estilos4.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">
+      <a href="Pag_prin.html">
+        <img src="img/logo.webp" alt="DamWoon Perú" width="150" height="50" />
+      </a>
+    </div>
+    <div class="links">
+      <a href="Pag_prin.html">Inicio</a>
+      <a href="Nosotros.html">Nosotros</a>
+      <a href="marcas.html">Marcas</a>
+      <a href="php/login.php">Iniciar Sesión</a>
+      <a href="formasPago.html">Formas de Pago</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="registration-section">
+    <div class="registration-container">
+      <div class="registration-form-container">
+        <h1>Formulario de Registro</h1>
+        <form id="registroForm" class="registration-form">
+          <input type="text" name="nombre" placeholder="Nombre completo" required />
+          <input type="email" name="email" placeholder="Correo electrónico" required />
+          <input type="text" name="telefono" placeholder="Teléfono" pattern="[0-9]{9}" required />
+          <input type="text" name="dni" placeholder="DNI" pattern="[0-9]{8}" required />
+          <input type="password" name="password" placeholder="Contraseña" required />
+          <input type="password" name="confirm_password" placeholder="Confirmar contraseña" required />
+          <button type="submit">Registrarse</button>
+        </form>
+        <div id="mensaje"></div>
+      </div>
+      <div class="registration-image">
+        <img src="img/607667-2160x3840-samsung-4k-sports-car-background-image.jpg" alt="DamWoon Perú - Registro" />
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-column">
+      <h3>DamWoon Perú</h3>
+      <p>Concesionario líder en venta de vehículos nuevos y seminuevos en Perú. Calidad y confianza desde 2010.</p>
+    </div>
+    <div class="footer-column">
+      <h3>Contacto</h3>
+      <address>
+        <p><i class="fas fa-map-marker-alt"></i> Av. Automotriz 123, Lima</p>
+        <p><i class="fas fa-phone"></i> (01) 234-5678</p>
+        <p><i class="fas fa-mobile-alt"></i> 912-345-678</p>
+        <p><i class="fas fa-envelope"></i> info@damwoonperu.com</p>
+      </address>
+    </div>
+    <div class="footer-column">
+      <h3>Enlaces Rápidos</h3>
+      <ul>
+        <li><a href="Pag_prin.html">Inicio</a></li>
+        <li><a href="marcas.html">Marcas</a></li>
+        <li><a href="formas-pago.html">Formas de Pago</a></li>
+        <li><a href="registro.html">Registrarse</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2023 DamWoon Perú. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById("registroForm").addEventListener("submit", async function (e) {
+  e.preventDefault();
+
+  const formData = new FormData(this);
+  const jsonData = {};
+  formData.forEach((value, key) => (jsonData[key] = value));
+
+  const res = await fetch("php/registrar.php", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(jsonData),
+  });
+
+  const resultado = await res.json();
+  const mensajeDiv = document.getElementById("mensaje");
+
+  if (resultado.success) {
+    mensajeDiv.innerHTML = `
+      <div class="success-message">
+        <i class="fas fa-check-circle"></i>
+        <span>${resultado.message} ¡Bienvenido a DamWoon Perú!</span>
+      </div>
+    `;
+    this.reset();
+    
+    setTimeout(() => {
+      window.location.href = "Pag_prin.html";
+    }, 3000);
+  } else {
+    mensajeDiv.innerHTML = `
+      <div class="error-message">
+        <i class="fas fa-exclamation-circle"></i>
+        <span>${resultado.message}</span>
+      </div>
+    `;
+  }
+});
+</script>
+
+</body>
+</html>

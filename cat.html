@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Autos - DamWoon Perú</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/estilos6.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="img/logo.webp" alt="DamWoon Perú">
+        </div>
+        <div class="links">
+            <a href="Pag_prin.html">Inicio</a>
+            <a href="Nosotros.html">Nosotros</a>
+            <a href="marcas.html">Marcas</a>
+            <a href="php/login.php">Iniciar Sesión</a>
+            <a href="formasPago.html">Formas de Pago</a>
+        </div>
+    </nav>
+
+    <section class="catalog-hero">
+        <div class="hero-content">
+            <h1>CATÁLOGO DE AUTOS</h1>
+            <p>Descubre nuestra exclusiva selección de vehículos nuevos y seminuevos</p>
+            <div class="scroll-indicator">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <section class="filter-section">
+            <div class="filter-container">
+                <div class="filter-group">
+                    <label for="brandFilter">Marca:</label>
+                    <select id="brandFilter">
+                        <option value="all">Todas las marcas</option>
+                        <option value="toyota">Toyota</option>
+                        <option value="honda">Honda</option>
+                        <option value="hyundai">Hyundai</option>
+                        <option value="kia">Kia</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="priceFilter">Rango de precios:</label>
+                    <select id="priceFilter">
+                        <option value="all">Todos los precios</option>
+                        <option value="0-25000">$0 - $25,000</option>
+                        <option value="25000-40000">$25,000 - $40,000</option>
+                        <option value="40000-60000">$40,000 - $60,000</option>
+                        <option value="60000+">Más de $60,000</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="typeFilter">Tipo de vehículo:</label>
+                    <select id="typeFilter">
+                        <option value="all">Todos los tipos</option>
+                        <option value="sedan">Sedán</option>
+                        <option value="suv">SUV</option>
+                        <option value="hatchback">Hatchback</option>
+                        <option value="pickup">Pickup</option>
+                    </select>
+                </div>
+                
+                <button class="filter-btn">Filtrar</button>
+                <button class="reset-btn">Reiniciar</button>
+            </div>
+        </section>
+
+        <section class="catalog-grid">
+            <div class="car-card" data-brand="toyota" data-price="32000" data-type="suv">
+                <div class="car-badge">NUEVO</div>
+                <div class="car-image">
+                    <img src="img/toyota-rav4.webp" alt="Toyota RAV4">
+                    <div class="car-overlay">
+                        <button class="quick-view">Vista rápida</button>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <div class="car-meta">
+                        <span class="car-year">2023</span>
+                        <span class="car-mileage">0 km</span>
+                    </div>
+                    <h3 class="car-title">Toyota RAV4 XLE</h3>
+                    <div class="car-features">
+                        <span><i class="fas fa-gas-pump"></i> Híbrido</span>
+                        <span><i class="fas fa-tachometer-alt"></i> 2.5L</span>
+                        <span><i class="fas fa-car"></i> Automático</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price">$32,000</span>
+                        <span class="msrp">$34,500 MSRP</span>
+                    </div>
+                    <div class="car-actions">
+                        <button class="btn-quote">Cotizar</button>
+                        <button class="btn-details">Ver detalles</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="car-card" data-brand="toyota" data-price="36000" data-type="pickup">
+                <div class="car-badge">NUEVO</div>
+                <div class="car-image">
+                    <img src="img/toyota-hilux.jpg" alt="Toyota Hilux">
+                    <div class="car-overlay">
+                        <button class="quick-view">Vista rápida</button>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <div class="car-meta">
+                        <span class="car-year">2023</span>
+                        <span class="car-mileage">0 km</span>
+                    </div>
+                    <h3 class="car-title">Toyota Hilux 4x4</h3>
+                    <div class="car-features">
+                        <span><i class="fas fa-gas-pump"></i> Diésel</span>
+                        <span><i class="fas fa-tachometer-alt"></i> 2.8L Turbo</span>
+                        <span><i class="fas fa-car"></i> Automático</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price">$36,000</span>
+                        <span class="msrp">$39,000 MSRP</span>
+                    </div>
+                    <div class="car-actions">
+                        <button class="btn-quote">Cotizar</button>
+                        <button class="btn-details">Ver detalles</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="car-card" data-brand="honda" data-price="28000" data-type="sedan">
+                <div class="car-badge">NUEVO</div>
+                <div class="car-image">
+                    <img src="img/honda-accord.webp" alt="Honda Accord">
+                    <div class="car-overlay">
+                        <button class="quick-view">Vista rápida</button>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <div class="car-meta">
+                        <span class="car-year">2023</span>
+                        <span class="car-mileage">0 km</span>
+                    </div>
+                    <h3 class="car-title">Honda Accord EX-L</h3>
+                    <div class="car-features">
+                        <span><i class="fas fa-gas-pump"></i> Gasolina</span>
+                        <span><i class="fas fa-tachometer-alt"></i> 1.5L Turbo</span>
+                        <span><i class="fas fa-car"></i> Automático</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price">$28,000</span>
+                        <span class="msrp">$30,500 MSRP</span>
+                    </div>
+                    <div class="car-actions">
+                        <button class="btn-quote">Cotizar</button>
+                        <button class="btn-details">Ver detalles</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="car-card" data-brand="honda" data-price="34000" data-type="suv">
+                <div class="car-badge">NUEVO</div>
+                <div class="car-image">
+                    <img src="img/honda-crv.jpg" alt="Honda CR-V">
+                    <div class="car-overlay">
+                        <button class="quick-view">Vista rápida</button>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <div class="car-meta">
+                        <span class="car-year">2023</span>
+                        <span class="car-mileage">0 km</span>
+                    </div>
+                    <h3 class="car-title">Honda CR-V EX-L</h3>
+                    <div class="car-features">
+                        <span><i class="fas fa-gas-pump"></i> Gasolina</span>
+                        <span><i class="fas fa-tachometer-alt"></i> 1.5L Turbo</span>
+                        <span><i class="fas fa-car"></i> Automático</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price">$34,000</span>
+                        <span class="msrp">$36,500 MSRP</span>
+                    </div>
+                    <div class="car-actions">
+                        <button class="btn-quote">Cotizar</button>
+                        <button class="btn-details">Ver detalles</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="car-card" data-brand="hyundai" data-price="22000" data-type="hatchback">
+                <div class="car-badge">NUEVO</div>
+                <div class="car-image">
+                    <img src="img/hyundai-elantra.jpeg" alt="Hyundai Elantra">
+                    <div class="car-overlay">
+                        <button class="quick-view">Vista rápida</button>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <div class="car-meta">
+                        <span class="car-year">2023</span>
+                        <span class="car-mileage">0 km</span>
+                    </div>
+                    <h3 class="car-title">Hyundai Elantra SEL</h3>
+                    <div class="car-features">
+                        <span><i class="fas fa-gas-pump"></i> Gasolina</span>
+                        <span><i class="fas fa-tachometer-alt"></i> 2.0L</span>
+                        <span><i class="fas fa-car"></i> Automático</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price">$22,000</span>
+                        <span class="msrp">$24,000 MSRP</span>
+                    </div>
+                    <div class="car-actions">
+                        <button class="btn-quote">Cotizar</button>
+                        <button class="btn-details">Ver detalles</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="car-card" data-brand="hyundai" data-price="29000" data-type="suv">
+                <div class="car-badge">NUEVO</div>
+                <div class="car-image">
+                    <img src="img/hyundai-tucson.jpg" alt="Hyundai Tucson">
+                    <div class="car-overlay">
+                        <button class="quick-view">Vista rápida</button>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <div class="car-meta">
+                        <span class="car-year">2023</span>
+                        <span class="car-mileage">0 km</span>
+                    </div>
+                    <h3 class="car-title">Hyundai Tucson Limited</h3>
+                    <div class="car-features">
+                        <span><i class="fas fa-gas-pump"></i> Gasolina</span>
+                        <span><i class="fas fa-tachometer-alt"></i> 2.5L</span>
+                        <span><i class="fas fa-car"></i> Automático</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price">$29,000</span>
+                        <span class="msrp">$32,000 MSRP</span>
+                    </div>
+                    <div class="car-actions">
+                        <button class="btn-quote">Cotizar</button>
+                        <button class="btn-details">Ver detalles</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="car-card" data-brand="kia" data-price="26000" data-type="suv">
+                <div class="car-badge">SEMINUEVO</div>
+                <div class="car-image">
+                    <img src="img/kia-sportage.jpg" alt="Kia Sportage">
+                    <div class="car-overlay">
+                        <button class="quick-view">Vista rápida</button>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <div class="car-meta">
+                        <span class="car-year">2022</span>
+                        <span class="car-mileage">8,200 km</span>
+                    </div>
+                    <h3 class="car-title">Kia Sportage LX</h3>
+                    <div class="car-features">
+                        <span><i class="fas fa-gas-pump"></i> Gasolina</span>
+                        <span><i class="fas fa-tachometer-alt"></i> 2.4L</span>
+                        <span><i class="fas fa-car"></i> Automático</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price">$26,000</span>
+                        <span class="msrp">$29,500 MSRP</span>
+                    </div>
+                    <div class="car-actions">
+                        <button class="btn-quote">Cotizar</button>
+                        <button class="btn-details">Ver detalles</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="car-card" data-brand="kia" data-price="31000" data-type="suv">
+                <div class="car-badge">NUEVO</div>
+                <div class="car-image">
+                    <img src="img/kia-sorento.jpg" alt="Kia Sorento">
+                    <div class="car-overlay">
+                        <button class="quick-view">Vista rápida</button>
+                    </div>
+                </div>
+                <div class="car-info">
+                    <div class="car-meta">
+                        <span class="car-year">2023</span>
+                        <span class="car-mileage">0 km</span>
+                    </div>
+                    <h3 class="car-title">Kia Sorento SX</h3>
+                    <div class="car-features">
+                        <span><i class="fas fa-gas-pump"></i> Gasolina</span>
+                        <span><i class="fas fa-tachometer-alt"></i> 2.5L Turbo</span>
+                        <span><i class="fas fa-car"></i> Automático</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price">$31,000</span>
+                        <span class="msrp">$34,500 MSRP</span>
+                    </div>
+                    <div class="car-actions">
+                        <button class="btn-quote">Cotizar</button>
+                        <button class="btn-details">Ver detalles</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="brand-showcase">
+            <h2 class="section-title">EXPLORA POR MARCAS</h2>
+            <div class="brands-grid">
+                <div class="brand-card">
+                    <img src="img/logo-toyota.png" alt="Toyota">
+                    <h3>Toyota</h3>
+                    <a href="marcas.html?brand=toyota" class="brand-btn">Ver modelos</a>
+                </div>
+                <div class="brand-card">
+                    <img src="img/logo-honda.png" alt="Honda">
+                    <h3>Honda</h3>
+                    <a href="marcas.html?brand=honda" class="brand-btn">Ver modelos</a>
+                </div>
+                <div class="brand-card">
+                    <img src="img/logo-hyundai.png" alt="Hyundai">
+                    <h3>Hyundai</h3>
+                    <a href="marcas.html?brand=hyundai" class="brand-btn">Ver modelos</a>
+                </div>
+                <div class="brand-card">
+                    <img src="img/logo-kia.png" alt="Kia">
+                    <h3>Kia</h3>
+                    <a href="marcas.html?brand=kia" class="brand-btn">Ver modelos</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="quickViewModal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div class="modal-car-details">
+                <div class="modal-car-gallery">
+                    <div class="main-image">
+                        <img id="modalMainImage" src="img/toyota-rav4.webp" alt="Vehículo">
+                    </div>
+                    <div class="thumbnail-grid">
+                        <img src="img/toyota-rav4.webp" alt="Vehículo 1" class="thumbnail active">
+                        <img src="img/toyota-rav4-interior.jpeg" alt="Vehículo 2" class="thumbnail">
+                        <img src="img/toyota-rav4-back.avif" alt="Vehículo 3" class="thumbnail">
+                        <img src="img/toyota-rav4.webp" alt="Vehículo 4" class="thumbnail">
+                    </div>
+                </div>
+                <div class="modal-car-info">
+                    <h2 id="modalCarTitle">Toyota RAV4 XLE</h2>
+                    <div class="car-meta">
+                        <span class="car-year">2023</span>
+                        <span class="car-mileage">0 km</span>
+                        <span class="car-stock">Disponible</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price">$32,000</span>
+                        <span class="msrp">$34,500 MSRP</span>
+                    </div>
+                    <div class="car-features">
+                        <h3>Características principales</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Motor 2.5L 4 cilindros</li>
+                            <li><i class="fas fa-check"></i> Transmisión automática</li>
+                            <li><i class="fas fa-check"></i> Tracción delantera</li>
+                            <li><i class="fas fa-check"></i> Sistema de infoentretenimiento 8"</li>
+                            <li><i class="fas fa-check"></i> Cámara de visión trasera</li>
+                            <li><i class="fas fa-check"></i> Control crucero adaptativo</li>
+                            <li><i class="fas fa-check"></i> Asientos de tela premium</li>
+                        </ul>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn-quote">Solicitar cotización</button>
+                        <button class="btn-test">Agendar test drive</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>DamWoon Perú</h3>
+                <p>Concesionario líder en venta de vehículos nuevos y seminuevos en Perú. Calidad y confianza desde 2010.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Av. Automotriz 123, Lima</p>
+                <p><i class="fas fa-phone"></i> (01) 234-5678</p>
+                <p><i class="fas fa-envelope"></i> info@damwoonperu.com</p>
+                <p><i class="fas fa-clock"></i> Lunes a Sábado: 9:00 am - 7:00 pm</p>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Enlaces Rápidos</h3>
+                <a href="index.html">Inicio</a>
+                <a href="marcas.html">Marcas</a>
+                <a href="test-drive.html">Test Drive</a>
+                <a href="formas-pago.html">Formas de Pago</a>
+                <a href="cotizacion.html">Registrarse</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2023 DamWoon Perú. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <button id="chatbot-button" style="position: fixed; bottom: 20px; right: 20px; background-color: #007bff; color: white; border: none; padding: 15px 20px; border-radius: 10px; cursor: pointer; z-index: 1000;">
+  <i class="fas fa-comments"></i> Chatbot
+ </button>
+
+        <div id="chatbot-container" style="position: fixed; bottom: 90px; right: 20px; width: 300px; background-color: white; border: 1px solid #ccc; border-radius: 10px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); display: none; flex-direction: column; overflow: hidden; z-index: 1000;">
+        <div style="background-color: #007bff; color: white; padding: 10px; text-align: center; font-weight: bold;">
+        Chat en vivo
+        </div>
+        <div id="chatbot-messages" style="padding: 10px; flex-grow: 1; overflow-y: auto;">
+        </div>
+        <div style="padding: 10px; border-top: 1px solid #eee; display: flex;">
+        <input type="text" id="chatbot-input" placeholder="Escribe tu consulta..." style="flex-grow: 1; padding: 8px; border: 1px solid #ddd; border-radius: 5px; margin-right: 5px;">
+        <button id="chatbot-send" style="background-color: #007bff; color: white; border: none; padding: 8px 12px; border-radius: 5px; cursor: pointer;"><i class="fas fa-paper-plane"></i></button>
+        </div>
+        </div>
+
+ <script src="js/chatbot.js"></script>
+    <script src="js/catalog.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const quickViewButtons = document.querySelectorAll('.quick-view');
+            const modal = document.getElementById('quickViewModal');
+            const closeModal = document.querySelector('.close-modal');
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            
+            quickViewButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    modal.style.display = 'block';
+                });
+            });
+            
+            closeModal.addEventListener('click', function() {
+                modal.style.display = 'none';
+            });
+            
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', function() {
+                    const mainImage = document.getElementById('modalMainImage');
+                    mainImage.src = this.src;
+                    
+                    thumbnails.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+            
+            const filterBtn = document.querySelector('.filter-btn');
+            const resetBtn = document.querySelector('.reset-btn');
+            const carCards = document.querySelectorAll('.car-card');
+            
+            filterBtn.addEventListener('click', function() {
+                const brand = document.getElementById('brandFilter').value;
+                const price = document.getElementById('priceFilter').value;
+                const type = document.getElementById('typeFilter').value;
+                
+                carCards.forEach(card => {
+                    const cardBrand = card.getAttribute('data-brand');
+                    const cardPrice = parseInt(card.getAttribute('data-price'));
+                    const cardType = card.getAttribute('data-type');
+                    
+                    let showCard = true;
+                    
+                    if (brand !== 'all' && cardBrand !== brand) {
+                        showCard = false;
+                    }
+                    
+                    if (price !== 'all') {
+                        if (price === '0-25000' && (cardPrice < 0 || cardPrice > 25000)) {
+                            showCard = false;
+                        } else if (price === '25000-40000' && (cardPrice < 25000 || cardPrice > 40000)) {
+                            showCard = false;
+                        } else if (price === '40000-60000' && (cardPrice < 40000 || cardPrice > 60000)) {
+                            showCard = false;
+                        } else if (price === '60000+' && cardPrice <= 60000) {
+                            showCard = false;
+                        }
+                    }
+                    
+                    if (type !== 'all' && cardType !== type) {
+                        showCard = false;
+                    }
+                    
+                    if (showCard) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+            
+            resetBtn.addEventListener('click', function() {
+                document.getElementById('brandFilter').value = 'all';
+                document.getElementById('priceFilter').value = 'all';
+                document.getElementById('typeFilter').value = 'all';
+                
+                carCards.forEach(card => {
+                    card.style.display = 'block';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
